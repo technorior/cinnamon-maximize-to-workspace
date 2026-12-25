@@ -14,6 +14,17 @@
     "default" : false,
     "description": "Automatically rename workspaces"
   },
+  "useIgnoreList" : {
+    "type" : "checkbox",
+    "default" : true,
+    "description": "Never move these apps to a new workspace when they are maximized"
+  },
+  "ignoreAppsList" : {
+    "type" : "entry",
+    "dependency" : "useIgnoreList",
+    "default" : "guake, yakuake, terminator-dropdown, tilda, cairo-dock, plank, docky",
+    "description": "Ignored apps (separate with \",\", case-insensitive substring or regexp on WM_CLASS)"
+  },
   "enableLogs" : {
     "type" : "checkbox",
     "default" : false,
